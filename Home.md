@@ -1,6 +1,5 @@
 # nginx
-`
-server {
+`server {
 	listen 8881;
 	listen [::]:8881;
 
